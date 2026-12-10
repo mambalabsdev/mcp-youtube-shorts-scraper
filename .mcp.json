@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-youtube-shorts-scraper"
+        "@mambalabsdev/mcp-youtube-shorts-scraper@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
