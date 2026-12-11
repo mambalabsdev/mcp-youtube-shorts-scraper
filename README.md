@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs YouTube Shorts Scraper actor on Apify. YouTube Shorts as rows, with views, likes, and comments.
 
+![YouTube Shorts Scraper output sample](docs/screenshots/youtube-shorts-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
