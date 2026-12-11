@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get YouTube Shorts",
     description:
-      "Read YouTube Shorts from channel Shorts tabs, from a YouTube search with the Shorts filter, or from Short links. Returns one row per Short with exact views, likes, comment count, publish date, hashtags, and channel, plus a free report row per source. Channels can be sorted by latest, popular, or oldest.",
+      "Read YouTube Shorts from channel Shorts tabs, from a YouTube search with the Shorts filter, or from Short links. Returns one row per Short with exact views, likes, comment count, publish date, hashtags, channel, views per day, and an outlier flag against the median Short of the same channel or search, plus a free report row per source. Channels can be sorted by latest, popular, or oldest.",
     annotations: {
       title: "Get YouTube Shorts",
       readOnlyHint: false,

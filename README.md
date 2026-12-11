@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs YouTube Shorts Scraper actor on Apify. YouTube 
 
 ## What it does
 
-Takes YouTube channels, search terms, or Short links and returns one row per Short with exact views, likes, comment count, publish date, hashtags, and channel, plus a free report row per source.
+Takes YouTube channels, search terms, or Short links and returns one row per Short with exact views, likes, comment count, publish date, hashtags, channel, views per day, and an outlier flag against the median Short of the same channel or search, plus a free report row per source.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
