@@ -1,6 +1,6 @@
 {
   "name": "mcp-youtube-shorts-scraper",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for YouTube Shorts Scraper: Shorts from channels, searches, or links with views, likes, comments, and dates.",
   "mcpServers": {
     "mcp-youtube-shorts-scraper": {
